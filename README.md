@@ -13,6 +13,9 @@ I turn messy, real-world data into findings people can act on. My background is 
 
 ## Featured Projects
 
+### [Aging Infrastructure Risk Dashboard: Pipeline Risk Portfolio Series)
+A three-stage Python and Tableau portfolio built on public incident data from the Pipeline and Hazardous Materials Safety Administration (PHMSA). The series starts by describing LNG facility incidents and works toward ranking aging pipeline infrastructure by risk.
+
 ### [Pennsylvania Democratic Voter Shift, 2020–2024](https://github.com/MutchkaJS/0101_Democratic_Voter_Shift_PA)
 County-level analysis of why Democratic vote share moved between 2020 and 2024. Combines American Community Survey demographic indicators with county election results, then separates the shift into **turnout decline** versus **persuasion loss**.
 `R` · `Python` · `Ridge regression` · `choropleth mapping` · `time-series forecasting`
