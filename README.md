@@ -57,7 +57,7 @@ Models how demographic characteristics relate to party affiliation, and locates 
 
 ## Currently Learning
 
-PySpark and scalable pipeline design, text analytics and NLP, and cloud/Databricks workflows — extending the statistical work above toward larger data and production-style engineering.
+PySpark and scalable pipeline design, text analytics and NLP, and cloud/Databricks workflows — extending the statistical work above toward larger data and production-style engineering.  Working toward Power BI PL-300 certification.
 
 <sub>Open to data analyst and data scientist roles in the Pittsburgh area or remote. Always glad to talk about election data, survey design, or anything involving a stubborn dataset.</sub>
 
