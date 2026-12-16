@@ -31,7 +31,7 @@ Models how demographic characteristics relate to party affiliation, and locates 
 | Area | Tools and methods |
 | --- | --- |
 | Languages | Python, R, SQL, SAS |
-| Visualization | Tableau, Power BI, Matplotlib, Seaborn, Excel |
+| Visualization | Tableau, (Power BI in progress), Matplotlib, Seaborn, Excel |
 | Data engineering | SQL database design, ETL, data cleaning and documentation, Spark/Databricks, Neo4j |
 | Statistics | Linear, logistic, multivariate, Ridge and Lasso regression; GEE; survival analysis; ANOVA; SEM; ARIMA and time-series forecasting |
 | Machine learning | Decision trees, random forests, SVM, KNN, K-means and hierarchical clustering, PCA, bagging and boosting |
