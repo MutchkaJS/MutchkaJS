@@ -5,10 +5,12 @@ Pittsburgh, PA · M.S. Data Analytics (Slippery Rock University, 2026) · M.A. A
 
 I turn messy, real-world data into findings people can act on. My background is unusual on purpose: six years of longitudinal statistical research in a clinical study, twelve years running a business on operating data, and graduate training in both survey methodology and modern data analytics. That mix means I care as much about how a number was produced as about how it gets explained.
 
-- Currently looking for data analyst / data scientist roles, with a strong interest in public opinion, elections, demographics, and civic research.
-- Working languages: **Python, R, SQL, SAS, Tableau, Excel, WIKI**
-- Reach me at **mutchkajs@gmail.com** · [LinkedIn](https://www.linkedin.com/in/johnmutchka)
+My projects use public data and focus on data quality: documented cleaning steps, validation checks, and reconciliation against independent sources before anything reaches a dashboard.
 
+- Currently looking for data analyst roles in sustainability reporting, energy and infrastructure, and business analytics.
+- **Tools:** Python (pandas, scikit-learn), R (tidyverse), SQL, Tableau, Excel (Power Query, PowerPivot), SAS, Stata, Git/GitHub
+- **Methods:** data pipelines and validation, GHG Protocol emissions accounting, regression and time series forecasting, survey and longitudinal analysis
+- **Reach me:** mutchkajs@gmail.com · [LinkedIn](https://www.linkedin.com/in/johnmutchka) · [Tableau Public](https://public.tableau.com/app/profile/john.mutchka)
 ---
 
 ## Featured Projects
@@ -39,7 +41,7 @@ Models how demographic characteristics relate to party affiliation, and locates 
 
 ---
 
-## Background
+## Selected Background
 
 **Senior Data Analyst — UPMC Developmental Trends Study.** Analyzed annual waves of a 15-year longitudinal study using GEE logistic regression, survival analysis, and repeated-measures ANOVA. Built and maintained the data-management systems, variable transformations, and documentation behind publication-quality, reproducible analysis.
 
