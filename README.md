@@ -15,6 +15,15 @@ My projects use public data and focus on data quality: documented cleaning steps
 
 ## Featured Projects
 
+### [Retail Store Scope 1 and 2 GHG Emissions Inventory, NYC 2022–2025](https://github.com/MutchkaJS/ghg-retail-inventory)
+A reproducible Scope 1 and Scope 2 (location-based) greenhouse gas inventory for New York City retail stores, built in R under the GHG Protocol Corporate Standard with U.S. EPA emission factors, and mapped to GRI, CDP, SASB, IFRS S2, and TCFD disclosure requirements.
+
+Real data, hypothetical portfolio. Activity data are real, public NYC Local Law 84 (LL84) building-energy benchmarking records. The stores belong to many different owners and are grouped here as one hypothetical retail portfolio. This is not any company's disclosure.
+
+The workflow follows the steps a corporate sustainability reporting team uses: collect activity data and emission factors, check data quality, calculate and verify emissions, reconcile against an independent source, and prepare disclosure-ready tables with a framework content index.
+
+
+
 ### [Aging Infrastructure Risk Dashboard: Pipeline Risk Portfolio Series](https://github.com/MutchkaJS/Aging_Infrastructure_Risk_Dashboard_Series)
 A three-stage Python and Tableau portfolio built on public incident data from the Pipeline and Hazardous Materials Safety Administration (PHMSA). The series starts by describing LNG facility incidents and works toward ranking aging pipeline infrastructure by risk.
 
