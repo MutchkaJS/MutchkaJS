@@ -15,7 +15,7 @@ My projects use public data and focus on data quality: documented cleaning steps
 
 ## Featured Projects
 
-### [Retail Store Scope 1 and 2 GHG Emissions Inventory, NYC 2022–2025](https://github.com/MutchkaJS/ghg-retail-inventory)
+### [Retail Store Scope 1 and 2 GHG Emissions Inventory, NYC 2022–2025](https://github.com/MutchkaJS/ghg-inventory-retail)
 A reproducible Scope 1 and Scope 2 (location-based) greenhouse gas inventory for New York City retail stores, built in R under the GHG Protocol Corporate Standard with U.S. EPA emission factors, and mapped to GRI, CDP, SASB, IFRS S2, and TCFD disclosure requirements.
 
 Real data, hypothetical portfolio. Activity data are real, public NYC Local Law 84 (LL84) building-energy benchmarking records. The stores belong to many different owners and are grouped here as one hypothetical retail portfolio. This is not any company's disclosure.
